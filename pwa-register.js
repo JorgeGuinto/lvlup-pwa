@@ -35,7 +35,7 @@
     }
   });
   const waiting = () => {
-    state.update = !!registration.waiting;
+    state.update = !!registration.active && !!registration.waiting;
     publish();
   };
   navigator.serviceWorker

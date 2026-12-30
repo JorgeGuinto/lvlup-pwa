@@ -1,6 +1,6 @@
 // The build script replaces these with a content hash and all exported assets.
-const VERSION = '508e0f8218c72470';
-const ASSETS = ["_expo/static/js/web/index-d99e0808f15e9e00b154f4e53f929477.js","favicon.ico","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","index.html","manifest.webmanifest","pwa-register.js"];
+const VERSION = '7a90ec35f6a73907';
+const ASSETS = ["_expo/static/js/web/index-63380d7147dedd60fab3ffc2451d6ea8.js","favicon.ico","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","index.html","manifest.webmanifest","pwa-register.js"];
 const ROOT = new URL('./', self.location.href).href;
 const PREFIX = `lvlup-shell:${new URL(ROOT).pathname}:`;
 const CACHE = PREFIX + VERSION;
